@@ -41,8 +41,8 @@ function mapPoint(
   raw: RawPoint,
   label: string,
 ): { ok: true; data: GpxPoint } | { ok: false; error: GpxParseError } {
-  const lat = parseFloat(raw.lat);
-  const lon = parseFloat(raw.lon);
+  const lat = raw.lat.trim() === '' ? NaN : Number(raw.lat);
+  const lon = raw.lon.trim() === '' ? NaN : Number(raw.lon);
 
   if (isNaN(lat) || isNaN(lon)) {
     return {
