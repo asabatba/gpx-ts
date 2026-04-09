@@ -1,4 +1,4 @@
-import { mapRawGpx, type RawGpx, type RawPoint, type RawRoute } from './mapper.ts';
+import { mapRawGpx, type RawGpx, type RawPoint, type RawRoute, type RawTrack } from './mapper.ts';
 import type { Gpx, ParseResult } from './types.ts';
 
 function getDirectChild(parent: Element, localName: string): Element | undefined {

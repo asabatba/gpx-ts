@@ -1,5 +1,5 @@
 import { XMLParser } from 'fast-xml-parser';
-import { mapRawGpx, type RawGpx, type RawPoint, type RawRoute } from './mapper.ts';
+import { mapRawGpx, type RawGpx, type RawPoint, type RawRoute, type RawTrack } from './mapper.ts';
 import type { Gpx, ParseResult } from './types.ts';
 
 const ARRAY_TAGS = new Set(['wpt', 'trk', 'rte', 'trkseg', 'trkpt', 'rtept']);
